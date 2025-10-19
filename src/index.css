@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+* {
+    background-color: white;
+}
+
+nav a .active {
+    background-color: chartreuse;
+}
